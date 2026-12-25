@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="Meus vídeos",Nome do primeiro vídeo
+https://cole-aqui-o-link-do-primeiro-video
+#EXTINF:-1 group-title="Meus vídeos",Nome do segundo vídeo
+https://cole-aqui-o-link-do-segundo-video
+#EXTINF:-1 group-title="Outra categoria",Nome do terceiro vídeo
+https://cole-aqui-o-link-do-terceiro-video
